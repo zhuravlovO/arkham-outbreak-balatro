@@ -1,0 +1,17 @@
+{
+  "id": "arkham_outbreak",
+  "name": "Arkham Outbreak",
+  "author": [
+    "Oleksii Zhurevlov"
+  ],
+  "description": "DC Comics Joker mod featuring the 4-phase Venom & Madness Epidemic system, 8 comic-book Jokers, 2 Tarot consumables, Arkham Deck, Showcase Challenge, and the Infected Batman Boss Blind.",
+  "prefix": "ao",
+  "main_file": "main.lua",
+  "priority": 0,
+  "badge_colour": "2ECC71",
+  "badge_text_colour": "111111",
+  "version": "1.0.0",
+  "dependencies": [
+    "Steamodded"
+  ]
+}
